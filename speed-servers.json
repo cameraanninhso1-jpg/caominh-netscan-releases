@@ -1,0 +1,4 @@
+{
+  "_ghi_chu": "Máy chủ đo tốc độ cho CaoMinh NetScan. vn: máy chủ đặt tại Việt Nam, định dạng LibreSpeed (server phải là HTTPS). App chọn máy chủ VN có ping thấp nhất; danh sách rỗng hoặc không máy nào trả lời thì dùng Cloudflare.",
+  "vn": []
+}
