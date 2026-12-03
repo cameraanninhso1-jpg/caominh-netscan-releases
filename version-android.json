@@ -1,0 +1,8 @@
+{
+  "version": "0.2.0",
+  "versionCode": 9,
+  "url": "https://github.com/cameraanninhso1-jpg/caominh-netscan-releases/releases/download/android-v0.2.0/CaoMinhNetScan-Android-0.2.0.apk",
+  "sha256": "C6756DA67A393A7ECA8E9B8EDE7A5012F142557D68D2B2A33A2CCCC23E71E17C",
+  "notes": "Bản Android đầu tiên: quét mạng, camera, Wi-Fi, NAT, Traceroute",
+  "date": "2026-12-03"
+}
